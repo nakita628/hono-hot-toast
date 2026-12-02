@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.1](https://github.com/nakita628/hono-hot-toast/compare/v0.1.0...v0.1.1) (2026-12-02)
+
+
+### Documentation
+
+* **docs:** remove the Differences and Development sections from the README ([1d47dd4](https://github.com/nakita628/hono-hot-toast/commit/1d47dd4a883483f2ba20bde4195df0cb5ef418a4))
+* **docs:** remove the Differences and Development sections from the README ([3909c78](https://github.com/nakita628/hono-hot-toast/commit/3909c784fd1b351b3346d0a2845cf396eda629b4))
+
 ## [0.1.0](https://github.com/nakita628/hono-hot-toast/compare/v0.0.1...v0.1.0) (2026-12-02)
 
 
