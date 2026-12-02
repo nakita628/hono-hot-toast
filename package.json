@@ -1,0 +1,67 @@
+{
+  "name": "hono-hot-toast",
+  "version": "0.0.1",
+  "description": "Smoking hot Hono notifications. A port of react-hot-toast for hono/jsx and hono/css.",
+  "keywords": [
+    "hono",
+    "toast"
+  ],
+  "homepage": "https://nakita628.github.io/hono-hot-toast/",
+  "bugs": {
+    "url": "https://github.com/nakita628/hono-hot-toast/issues"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nakita628/hono-hot-toast.git"
+  },
+  "files": [
+    "dist",
+    "src",
+    "LICENSE-THIRD-PARTY"
+  ],
+  "type": "module",
+  "sideEffects": [
+    "./dist/index.js",
+    "./dist/index.cjs",
+    "./src/components/style.ts"
+  ],
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    "./package.json": "./package.json",
+    ".": {
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./headless": {
+      "import": "./dist/headless.js",
+      "require": "./dist/headless.cjs"
+    }
+  },
+  "scripts": {
+    "build": "vp pack",
+    "dev": "vp pack --watch",
+    "test": "vp test run",
+    "check": "vp check",
+    "fix": "vp check --fix",
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build"
+  },
+  "devDependencies": {
+    "@storybook/html-vite": "^10.6.10",
+    "@tailwindcss/vite": "^4.3.5",
+    "happy-dom": "^21.0.4",
+    "hono": "^4.13.23",
+    "storybook": "^10.6.10",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2",
+    "vite": "catalog:",
+    "vite-plus": "catalog:"
+  },
+  "peerDependencies": {
+    "hono": ">=4.6.0"
+  },
+  "packageManager": "pnpm@11.7.0"
+}
