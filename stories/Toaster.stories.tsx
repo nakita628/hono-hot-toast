@@ -199,6 +199,32 @@ export const ClassNameOverride: Story = {
     ),
 };
 
+/**
+ * `containerStyle` and `containerClassName` style the fixed container the
+ * toasts sit in: here it is moved down 80px, e.g. to clear a header.
+ */
+export const ContainerStyle: Story = {
+  render: (args) =>
+    mount(
+      <>
+        {/* containerClassName takes a plain string, not a hono/css class */}
+        <style>
+          {
+            '.inset-toaster { outline: 2px dashed #fb923c; outline-offset: 4px; }'
+          }
+        </style>
+        <Row>
+          <Button onClick={() => toast('Below the header')}>Show toast</Button>
+        </Row>
+        <Toaster
+          {...args}
+          containerStyle={{ top: 80, left: 40, right: 40, bottom: 40 }}
+          containerClassName="inset-toaster"
+        />
+      </>
+    ),
+};
+
 const closeClass = css`
   border: none;
   background: transparent;
