@@ -4,9 +4,6 @@
   "description": "Smoking hot Hono notifications. A port of react-hot-toast for hono/jsx and hono/css.",
   "keywords": [
     "hono",
-    "jsx",
-    "notifications",
-    "snackbar",
     "toast"
   ],
   "homepage": "https://nakita628.github.io/hono-hot-toast/",
