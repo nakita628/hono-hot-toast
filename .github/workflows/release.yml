@@ -5,7 +5,9 @@ name: release
 # On every push to main it keeps one pull request open that bumps the version in package.json
 # and writes CHANGELOG.md from the Conventional Commits since the last tag: `fix` is a patch,
 # `feat` a minor, and a breaking change a minor too while the version is 0.x
-# (release-please-config.json).
+# (release-please-config.json). `docs` is a patch as well: the README is the page of the
+# package on npm, and only a release puts a new one there. The other types are left out of
+# the changelog and open no pull request by themselves.
 #
 # Merging that pull request is the release decision. The push it makes runs this workflow
 # again: release-please tags the merge commit, writes the GitHub release from the changelog
