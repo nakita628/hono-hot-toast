@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.2](https://github.com/nakita628/hono-hot-toast/compare/v0.1.1...v0.1.2) (2026-12-02)
+
+
+### Documentation
+
+* **storybook:** add ToastBar and toast() API stories ([846aeb0](https://github.com/nakita628/hono-hot-toast/commit/846aeb0a3d3505b94f41192ad981398829b89c89))
+
 ## [0.1.1](https://github.com/nakita628/hono-hot-toast/compare/v0.1.0...v0.1.1) (2026-12-02)
 
 
