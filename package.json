@@ -1,6 +1,6 @@
 {
   "name": "hono-hot-toast",
-  "version": "0.0.1",
+  "version": "0.1.0",
   "description": "Smoking hot Hono notifications. A port of react-hot-toast for hono/jsx and hono/css.",
   "keywords": [
     "hono",
