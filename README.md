@@ -174,34 +174,6 @@ hono-hot-toast declares the layer order `theme, base, components, utilities` (th
 Tailwind v4 uses). Utilities therefore win, and preflight does not reset the defaults.
 Values set with the `style` option are inline and still beat classes.
 
-## Differences from react-hot-toast
-
-- Messages and icons are anything `hono/jsx` can render (`Child`) instead of React elements.
-- `CheckmarkIcon`, `ErrorIcon` and `LoaderIcon` take `primary` / `secondary`, plus `class` and `style`.
-- The container attribute is `data-hht-toaster` (was `data-rht-toaster`).
-- Styles live in a `<style id="hono-hot-toast">` element that is created in `<head>` on first use.
-  With a strict CSP, put `<style id="hono-hot-toast" nonce="...">` in your document and it will be reused.
-- Styles rely on native CSS nesting, like the `hono/css` helper itself, and on cascade layers
-  (the default bar styles are in `@layer components`; react-hot-toast leaves them unlayered).
-
-## Development
-
-```sh
-pnpm install
-pnpm check            # vp check: format (Oxfmt), lint (Oxlint) and type-check
-pnpm fix              # vp check --fix
-pnpm test             # vp test: Vitest + happy-dom
-pnpm build            # vp pack: tsdown -> dist/
-pnpm storybook        # http://localhost:6006
-pnpm build-storybook
-```
-
-Tooling is [Vite+](https://viteplus.dev/); build, test, lint and format settings
-all live in `vite.config.ts`.
-
-Storybook uses `@storybook/html-vite`; each story renders its `hono/jsx` tree
-with `hono/jsx/dom` (see `stories/mount.tsx`).
-
 ## License
 
 Distributed under the MIT License. See [LICENSE](https://github.com/nakita628/hono-hot-toast?tab=MIT-1-ov-file) for more information.
